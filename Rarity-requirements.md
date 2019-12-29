@@ -1,0 +1,3 @@
+Based on some technicalities in how StS generates card rewards after fights, there needs to be **at least** as many cards of each rarity as the maximum number of cards that can be offered in post-fight rewards. For example, after most fights a selection of 3 cards are shown, but as the "Quesation Card" relic can increase the number of cards to 4, there needs to be at least 4 cards of each rarity (common, uncommon, rare).
+
+If some other relic/power/etc increases the maximum number of card rewards above 4, the number of cards in each rarity **must** match this new number.
